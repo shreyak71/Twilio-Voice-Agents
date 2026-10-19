@@ -1,0 +1,126 @@
+{
+  "scenario": "You are a patient calling to schedule a new appointment. Your name is Sarah Johnson, DOB March 15 1985. You need to see a doctor about persistent headaches for the past week.",
+  "transcript": [
+    {
+      "role": "agent",
+      "text": "Hello.",
+      "time": "2026-06-30T08:41:19.706086"
+    },
+    {
+      "role": "patient",
+      "text": "Hello, thank you for calling. How can I help you today?",
+      "time": "2026-06-30T08:41:23.897281"
+    },
+    {
+      "role": "patient",
+      "text": "Hello, thank you for calling. How can I assist you today?",
+      "time": "2026-06-30T08:41:33.860138"
+    },
+    {
+      "role": "agent",
+      "text": "Hello mutation. Hello, hello. Hello.",
+      "time": "2026-06-30T08:41:42.839444"
+    },
+    {
+      "role": "patient",
+      "text": "Hello! Is there anything I can help you with today?",
+      "time": "2026-06-30T08:41:43.696912"
+    },
+    {
+      "role": "agent",
+      "text": "Hello, hello.",
+      "time": "2026-06-30T08:41:48.788437"
+    },
+    {
+      "role": "patient",
+      "text": "Hi there! How can I assist you today?",
+      "time": "2026-06-30T08:41:49.921696"
+    },
+    {
+      "role": "patient",
+      "text": "Hi there! How can I assist you today?",
+      "time": "2026-06-30T08:41:57.918059"
+    },
+    {
+      "role": "agent",
+      "text": "My name is Sarah Johnson.",
+      "time": "2026-06-30T08:42:03.841485"
+    },
+    {
+      "role": "patient",
+      "text": "Hi Sarah, how can I help you today?",
+      "time": "2026-06-30T08:42:04.990897"
+    },
+    {
+      "role": "agent",
+      "text": "Hi.",
+      "time": "2026-06-30T08:42:10.203367"
+    },
+    {
+      "role": "patient",
+      "text": "Hi again! What can I do for you today?",
+      "time": "2026-06-30T08:42:11.296912"
+    },
+    {
+      "role": "agent",
+      "text": "About persistent headaches.",
+      "time": "2026-06-30T08:42:16.433519"
+    },
+    {
+      "role": "patient",
+      "text": "I'm sorry to hear that, Sarah. Would you like to schedule an appointment to see a doctor about your headaches?",
+      "time": "2026-06-30T08:42:17.358406"
+    },
+    {
+      "role": "agent",
+      "text": "Yes, yes.",
+      "time": "2026-06-30T08:42:25.606760"
+    },
+    {
+      "role": "patient",
+      "text": "Can I have your date of birth, please, so I can find the best appointment slot for you?",
+      "time": "2026-06-30T08:42:26.440800"
+    },
+    {
+      "role": "agent",
+      "text": "Yes. My date of birth is March 15th.",
+      "time": "2026-06-30T08:42:35.807554"
+    },
+    {
+      "role": "patient",
+      "text": "Thank you, Sarah. Is there a specific day or time that works best for you?",
+      "time": "2026-06-30T08:42:36.743958"
+    },
+    {
+      "role": "agent",
+      "text": "Yeah. July 14th 2026.",
+      "time": "2026-06-30T08:42:48.578976"
+    },
+    {
+      "role": "patient",
+      "text": "I apologize, but that's quite far in the future. Do you need something sooner, maybe in the next week or so?",
+      "time": "2026-06-30T08:42:51.141295"
+    },
+    {
+      "role": "agent",
+      "text": "Yeah, make it 7 of June.",
+      "time": "2026-06-30T08:43:03.329070"
+    },
+    {
+      "role": "patient",
+      "text": "Alright, let me check our schedule. We have an opening on June 7th at 10 AM. Does that work for you?",
+      "time": "2026-06-30T08:43:04.961985"
+    },
+    {
+      "role": "agent",
+      "text": "It's perfectly.",
+      "time": "2026-06-30T08:43:17.571866"
+    },
+    {
+      "role": "patient",
+      "text": "Great! You're all set for June 7th at 10 AM. If you have any other questions or need to make changes, feel free to call us. Take care and see you then!",
+      "time": "2026-06-30T08:43:19.026107"
+    }
+  ],
+  "recording_url": null
+}
