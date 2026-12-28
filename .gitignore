@@ -1,0 +1,27 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+env
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Recordings and patient data
+recordings/
+transcripts/
+transcript_*.json
+
+# Logs
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
